@@ -1,0 +1,438 @@
+curl 'https://www.ackodev.com/auto-post-payment/bff-service/sdui/api/v1/next-node' \
+  -H 'accept: application/json, text/plain, */*' \
+  -H 'accept-language: en-US,en;q=0.9' \
+  -H 'cache-control: no-cache' \
+  -H 'content-type: application/json' \
+  -b '<COOKIE_HEADER_REDACTED>' \
+  -H 'origin: https://www.ackodev.com' \
+  -H 'pragma: no-cache' \
+  -H 'priority: u=1, i' \
+  -H 'referer: https://www.ackodev.com/gi/auto-post-payment/update-details?current_node=user_vehicle_info_collection_node&origin=acko_new_car&product=car&is_new_car=true&proposal_ekey=92pDQH_gXzEGQbM7MyK3CQ&payment_loader=true' \
+  -H 'sec-ch-ua: "Chromium";v="148", "Google Chrome";v="148", "Not/A)Brand";v="99"' \
+  -H 'sec-ch-ua-mobile: ?0' \
+  -H 'sec-ch-ua-platform: "macOS"' \
+  -H 'sec-fetch-dest: empty' \
+  -H 'sec-fetch-mode: cors' \
+  -H 'sec-fetch-site: same-origin' \
+  -H 'user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36' \
+  -H 'x-source-id: STORE-FRONTEND' \
+  --data-raw '{"current_node":"user_vehicle_info_collection_node","expected_node":null,"journey":"new_vehicle","data":{"proposal_ekey":"92pDQH_gXzEGQbM7MyK3CQ","policy_ekey":null,"isIos":false,"origin":"acko_new_car","full_name":"Jayesh","email_id":"jayesh.mali@acko.tech","engine_number":"asdf32","chassis_number":"asdf234","is_loan":false,"loan_provider":"","policy_start_date":1779301800000,"product":"car","is_new_car":true,"isAdvisor":false,"appVersion":"","is_mobile":false,"platform":"web","product_key":"car"}}'
+
+
+  response
+  {
+    "url": {
+        "base_path": "proposal-status",
+        "host_name": "",
+        "query_params": {
+            "origin": "acko_new_car",
+            "is_new_car": true,
+            "current_node": "new_car_kyc_status_node",
+            "proposal_ekey": "92pDQH_gXzEGQbM7MyK3CQ"
+        }
+    },
+    "children": [
+        {
+            "id": "sdui_common_data",
+            "data": {
+                "props": {
+                    "is_visible": false,
+                    "payloadData": {
+                        "userData": {
+                            "ekey": "L5KCXfK32YNmUF_VVNfCZA",
+                            "name": "",
+                            "phone": "6077778878",
+                            "email": null,
+                            "amazon_prime": false,
+                            "whatsapp_optin": true,
+                            "date_of_birth": null,
+                            "gender": "",
+                            "addresses": [],
+                            "is_amazon": false
+                        }
+                    }
+                }
+            },
+            "type": "sdui_common_props"
+        },
+        {
+            "id": "policy_details_validation_layout",
+            "data": {
+                "props": {
+                    "styles": {
+                        "container": {},
+                        "endorsement": {
+                            "background": "transparent"
+                        },
+                        "mobileContainer": {
+                            "background": null
+                        }
+                    },
+                    "is_visible": true,
+                    "userDataPath": "sdui_common_data.props.payloadData.userData"
+                }
+            },
+            "type": "layout",
+            "actions": {
+                "on_load": [
+                    {
+                        "args": {
+                            "type": "PAGE_EVENT",
+                            "payload": {
+                                "email": "jayesh.mali@acko.tech",
+                                "phone": "6077778878",
+                                "stage": "next_step_kyc",
+                                "journey": "new car",
+                                "page_name": "next_steps",
+                                "view_name": "view_page_next_steps",
+                                "view_type": "view_page",
+                                "proposal_id": "92pDQH_gXzEGQbM7MyK3CQ",
+                                "is_acko_customer": "",
+                                "registration_number": null
+                            },
+                            "eventName": "view"
+                        },
+                        "type": "triggerSegmentEvent"
+                    }
+                ]
+            },
+            "children": [
+                {
+                    "id": "pi_and_kyc_status_back",
+                    "data": {
+                        "props": {
+                            "path": "/images/back.svg",
+                            "styles": {
+                                "background": "rgb(248, 247, 252)",
+                                "containerMobile": {
+                                    "padding": "20px 20px 16px"
+                                },
+                                "containerDesktop": {
+                                    "padding": "32px 32px 20px"
+                                }
+                            },
+                            "is_visible": true
+                        }
+                    },
+                    "type": "back_block",
+                    "actions": {
+                        "on_click": [
+                            {
+                                "args": {},
+                                "type": "openMyAccount"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": "policy_details_validation_header",
+                    "data": {
+                        "props": {
+                            "label": "Just one last thing, <span>complete your KYC</span> to get your policy",
+                            "styles": {
+                                "mobile": {
+                                    "title": {
+                                        "fontSize": "20px",
+                                        "lineHeight": "32px"
+                                    }
+                                },
+                                "padding": "0 20px 32px"
+                            },
+                            "is_visible": true
+                        }
+                    },
+                    "type": "page_heading"
+                },
+                {
+                    "id": "status-card",
+                    "data": {
+                        "props": {
+                            "noteText": "",
+                            "is_visible": true,
+                            "vehicleType": "car",
+                            "vehicleNumber": null,
+                            "vehicleVariant": "Tata Tiago XZ"
+                        }
+                    },
+                    "type": "status_card",
+                    "actions": {
+                        "on_load": [
+                            {
+                                "args": {
+                                    "totalCount": 5,
+                                    "intervalTime": 3000,
+                                    "sourceDetails": {
+                                        "id": "progress_bar",
+                                        "buttonId": "policy_details_validation_footer_button",
+                                        "fullPath": "data.props.items",
+                                        "dataAttribute": "items",
+                                        "buttonAttribute": "link"
+                                    }
+                                },
+                                "type": "checkProposalStatus"
+                            }
+                        ]
+                    },
+                    "children": [
+                        {
+                            "id": "progress_bar",
+                            "data": {
+                                "props": {
+                                    "items": [
+                                        {
+                                            "title": "Policy payment",
+                                            "status": "Completed"
+                                        },
+                                        {
+                                            "title": "1-click KYC",
+                                            "status": "Pending"
+                                        }
+                                    ],
+                                    "is_visible": true
+                                }
+                            },
+                            "type": "progress_bar",
+                            "actions": {
+                                "on_click": [
+                                    {
+                                        "args": {
+                                            "type": "TRACK_EVENT",
+                                            "payload": {
+                                                "email": "jayesh.mali@acko.tech",
+                                                "phone": "6077778878",
+                                                "stage": "next_step_kyc",
+                                                "journey": "new car",
+                                                "page_name": "next_steps",
+                                                "action_name": "tap_reschedule_inspection",
+                                                "action_type": "tap_btn",
+                                                "proposal_id": "92pDQH_gXzEGQbM7MyK3CQ",
+                                                "is_acko_customer": "",
+                                                "registration_number": null
+                                            },
+                                            "eventName": "action"
+                                        },
+                                        "type": "triggerSegmentEvent"
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "id": "important_note",
+                    "data": {
+                        "props": {
+                            "title": "",
+                            "pointers": [
+                                {
+                                    "path": "/images/law_legal.svg",
+                                    "text": "As per Government regulations, KYC is mandatory for policy issuance."
+                                },
+                                {
+                                    "path": "/images/money_cash.svg",
+                                    "text": "KYC must be done by the owner of the ACKO account associated with xxxx7767"
+                                },
+                                {
+                                    "path": "/images/kyc.svg",
+                                    "text": "PAN card and Aadhaar card of the payer are required for KYC."
+                                }
+                            ],
+                            "is_visible": true,
+                            "noteMessage": ""
+                        }
+                    },
+                    "type": "important_note"
+                },
+                {
+                    "id": "policy_details_validation_footer",
+                    "data": {
+                        "props": {
+                            "styles": {
+                                "mobile": {
+                                    "container": {
+                                        "flexDirection": "column"
+                                    }
+                                },
+                                "desktop": {
+                                    "container": {
+                                        "gap": "20px",
+                                        "flexDirection": "row-reverse",
+                                        "justifyContent": "flex-start"
+                                    }
+                                }
+                            },
+                            "cueText": "",
+                            "is_visible": true,
+                            "adjustForNewCar": true
+                        }
+                    },
+                    "type": "footer",
+                    "children": [
+                        {
+                            "id": "policy_details_validation_footer_button",
+                            "data": {
+                                "props": {
+                                    "link": "",
+                                    "label": "Do 1-click KYC",
+                                    "is_visible": true
+                                }
+                            },
+                            "type": "primary_button",
+                            "actions": {
+                                "on_click": [
+                                    {
+                                        "args": {
+                                            "flag": false,
+                                            "on_reject": [
+                                                {
+                                                    "args": {
+                                                        "id": "policy_details_validation_footer_button",
+                                                        "dataAttribute": "link"
+                                                    },
+                                                    "type": "openUrl"
+                                                },
+                                                {
+                                                    "args": {
+                                                        "type": "TRACK_EVENT",
+                                                        "payload": {
+                                                            "email": "jayesh.mali@acko.tech",
+                                                            "phone": "6077778878",
+                                                            "stage": "next_step_kyc",
+                                                            "journey": "new car",
+                                                            "page_name": "next_steps",
+                                                            "action_name": "tap_do_kyc",
+                                                            "action_type": "tap_btn",
+                                                            "proposal_id": "92pDQH_gXzEGQbM7MyK3CQ",
+                                                            "is_acko_customer": "",
+                                                            "registration_number": null
+                                                        },
+                                                        "eventName": "action"
+                                                    },
+                                                    "type": "triggerSegmentEvent"
+                                                }
+                                            ],
+                                            "on_success": [
+                                                {
+                                                    "args": {
+                                                        "id": "policy_details_validation_layout",
+                                                        "visibility": false
+                                                    },
+                                                    "type": "updateVisibility"
+                                                },
+                                                {
+                                                    "args": {
+                                                        "id": "self_pi_desktop_screen_layout",
+                                                        "visibility": true
+                                                    },
+                                                    "type": "updateVisibility"
+                                                }
+                                            ]
+                                        },
+                                        "type": "checkFlag"
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "refund_modal",
+            "data": {
+                "props": {
+                    "is_visible": false
+                }
+            },
+            "type": "modal",
+            "children": [
+                {
+                    "id": "refund_modal_body",
+                    "data": {
+                        "props": {
+                            "path": "/images/error_alert_caution.svg",
+                            "title": "Are you sure you want to cancel inspection?",
+                            "is_visible": true,
+                            "description": "The self-inspection takes only about 4 minutes to complete, and 99% of inspections get approved seamlessly."
+                        }
+                    },
+                    "type": "confirm_card"
+                },
+                {
+                    "id": "refund_modal_primary_button",
+                    "data": {
+                        "props": {
+                            "link": "https://www.ackodev.com/central-kyc?request_id=cee4ffc7-dbed-4476-b662-b290d015e400",
+                            "label": "Proceed with self-inspection",
+                            "is_visible": true
+                        }
+                    },
+                    "type": "primary_button",
+                    "actions": {
+                        "on_click": [
+                            {
+                                "args": {
+                                    "id": "policy_details_validation_footer_button",
+                                    "dataAttribute": "link"
+                                },
+                                "type": "openUrl"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": "refund_modal_secondary_button",
+                    "data": {
+                        "props": {
+                            "label": "Cancel and get refund",
+                            "styles": {
+                                "mobile": {
+                                    "color": "var(--text-primary-n-600, #040222)",
+                                    "border": "1px solid var(--button-secondary-n-600, #040222)",
+                                    "height": "48px",
+                                    "fontSize": "16px",
+                                    "fontStyle": "normal",
+                                    "marginTop": "16px",
+                                    "textAlign": "center",
+                                    "fontFamily": "Euclid Circular B",
+                                    "fontWeight": "600",
+                                    "lineHeight": "32px",
+                                    "borderRadius": "8px",
+                                    "letterSpacing": "0.1px",
+                                    "paddingBottom": "19px"
+                                },
+                                "desktop": {
+                                    "color": "var(--text-primary-n-600, #040222)",
+                                    "border": "1px solid var(--button-secondary-n-600, #040222)",
+                                    "height": "48px",
+                                    "fontSize": "16px",
+                                    "fontStyle": "normal",
+                                    "marginTop": "16px",
+                                    "textAlign": "center",
+                                    "fontFamily": "Euclid Circular B",
+                                    "fontWeight": "600",
+                                    "lineHeight": "32px",
+                                    "borderRadius": "8px",
+                                    "letterSpacing": "0.1px",
+                                    "paddingBottom": "19px"
+                                }
+                            },
+                            "is_visible": true
+                        }
+                    },
+                    "type": "secondary_button",
+                    "actions": {
+                        "on_click": [
+                            {
+                                "args": {},
+                                "type": "cancelPolicyGetRefund"
+                            }
+                        ]
+                    }
+                }
+            ]
+        }
+    ],
+    "meta_data": {},
+    "current_node": "new_car_kyc_status_node"
+}

@@ -1,0 +1,6 @@
+.codeatlas/
+__pycache__/
+*.pyc
+
+# Archon workflow runtime
+.archon/runs/

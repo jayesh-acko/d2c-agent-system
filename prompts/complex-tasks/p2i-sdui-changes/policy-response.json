@@ -1,0 +1,729 @@
+[
+    {
+        "id": "31d4efec-4b1d-420f-a250-c69bed65e808",
+        "proposal_id": "0994c945-3368-407f-a036-9b84d39d2e7c",
+        "policy_ekey": "31d4efec-4b1d-420f-a250-c69bed65e808",
+        "maverick_policy_uuid": "31d4efec-4b1d-420f-a250-c69bed65e808",
+        "policy_number": "BA1056/00",
+        "version": "1",
+        "policy_status": "created",
+        "system_type": "NEW",
+        "created_on": "2026-05-19T16:12:14.271Z",
+        "updated_on": "2026-05-19T16:12:14.271Z",
+        "plan": {
+            "id": "0030c82b-d02b-4037-bcd5-9a1c357616e3",
+            "product": "car",
+            "intermediary_id": 218,
+            "premium": {
+                "amount": 17758.895,
+                "breakup": {
+                    "gross_premium": 17758.895,
+                    "net_premium": 17758.895,
+                    "tax": 0.0,
+                    "discount": 0.0,
+                    "loading": 0.0
+                }
+            },
+            "covers": [
+                {
+                    "id": "own_damage",
+                    "cover_type": "own_damage",
+                    "cover_version": 1,
+                    "premium": {
+                        "amount": 550.0,
+                        "breakup": {
+                            "net_premium": 550.0,
+                            "discount": 0.0,
+                            "tax": 0.0
+                        }
+                    },
+                    "meta": {}
+                }
+            ]
+        },
+        "asset": {
+            "variant_id": "12323",
+            "variant_ekey": "99T4RZF1F4RmFr7mE7HhaA",
+            "registration_number": "GJ06PN5933",
+            "engine_number": "ENG12345",
+            "chassis_number": "CHS12345",
+            "vehicle_type": "private",
+            "is_new": false,
+            "registration_year": 2026,
+            "manufacturing_year": 2026,
+            "make_name": "Hyundai",
+            "model_name": "Creta",
+            "fuel_type": "petrol",
+            "is_commercial": false,
+            "variant_name": "S (O) 1.5 Petrol CVT Knight Edition",
+            "ex_showroom_price": 100000.0
+        },
+        "user_details": {
+            "user_id": "535178",
+            "name": "Jayesh Mali",
+            "phone": "6000800643",
+            "email": "jayesh.mali@acko.tech",
+            "address": {
+                "pin_code": 560038
+            }
+        }
+    },
+    {
+        "id": "1bde1330-7ed5-43ca-b692-ea6697b5fda8",
+        "proposal_id": "0994c945-3368-407f-a036-9b84d39d2e7c",
+        "policy_ekey": "1bde1330-7ed5-43ca-b692-ea6697b5fda8",
+        "maverick_policy_uuid": "1bde1330-7ed5-43ca-b692-ea6697b5fda8",
+        "policy_number": "BA1056/00",
+        "version": "1",
+        "policy_status": "created",
+        "system_type": "NEW",
+        "created_on": "2026-05-19T16:12:14.271Z",
+        "updated_on": "2026-05-19T16:12:14.271Z",
+        "plan": {
+            "id": "b6694a67-13be-4412-a016-23234864d537",
+            "product": "car",
+            "intermediary_id": 218,
+            "premium": {
+                "amount": 17758.895,
+                "breakup": {
+                    "gross_premium": 17758.895,
+                    "net_premium": 17758.895,
+                    "tax": 0.0,
+                    "discount": 0.0,
+                    "loading": 0.0
+                }
+            },
+            "covers": [
+                {
+                    "id": "personal_accident",
+                    "cover_type": "personal_accident",
+                    "cover_version": 1,
+                    "meta": {}
+                }
+            ]
+        },
+        "asset": {
+            "variant_id": "12323",
+            "variant_ekey": "99T4RZF1F4RmFr7mE7HhaA",
+            "registration_number": "GJ06PN5933",
+            "engine_number": "ENG12345",
+            "chassis_number": "CHS12345",
+            "vehicle_type": "private",
+            "is_new": false,
+            "registration_year": 2026,
+            "manufacturing_year": 2026,
+            "make_name": "Hyundai",
+            "model_name": "Creta",
+            "fuel_type": "petrol",
+            "is_commercial": false,
+            "variant_name": "S (O) 1.5 Petrol CVT Knight Edition",
+            "ex_showroom_price": 100000.0
+        },
+        "user_details": {
+            "user_id": "535178",
+            "name": "Jayesh Mali",
+            "phone": "6000800643",
+            "email": "jayesh.mali@acko.tech",
+            "address": {
+                "pin_code": 560038
+            }
+        }
+    },
+    {
+        "id": "dd170e94-58d5-44a1-8272-de004079f4e9",
+        "proposal_id": "0994c945-3368-407f-a036-9b84d39d2e7c",
+        "policy_ekey": "dd170e94-58d5-44a1-8272-de004079f4e9",
+        "maverick_policy_uuid": "dd170e94-58d5-44a1-8272-de004079f4e9",
+        "policy_number": "BA1056/00",
+        "version": "1",
+        "policy_status": "created",
+        "system_type": "NEW",
+        "created_on": "2026-05-19T16:12:14.271Z",
+        "updated_on": "2026-05-19T16:12:14.271Z",
+        "plan": {
+            "id": "e3dc789b-25a9-49cf-8253-65027b230d50",
+            "product": "car",
+            "intermediary_id": 218,
+            "premium": {
+                "amount": 17758.895,
+                "breakup": {
+                    "gross_premium": 17758.895,
+                    "net_premium": 17758.895,
+                    "tax": 0.0,
+                    "discount": 0.0,
+                    "loading": 0.0
+                }
+            },
+            "covers": [
+                {
+                    "id": "own_damage",
+                    "cover_type": "own_damage",
+                    "cover_version": 1,
+                    "premium": {
+                        "amount": 550.0,
+                        "breakup": {
+                            "net_premium": 550.0,
+                            "discount": 0.0,
+                            "tax": 0.0
+                        }
+                    },
+                    "meta": {}
+                }
+            ]
+        },
+        "asset": {
+            "variant_id": "12323",
+            "variant_ekey": "99T4RZF1F4RmFr7mE7HhaA",
+            "registration_number": "GJ06PN5933",
+            "engine_number": "ENG12345",
+            "chassis_number": "CHS12345",
+            "vehicle_type": "private",
+            "is_new": false,
+            "registration_year": 2026,
+            "manufacturing_year": 2026,
+            "make_name": "Hyundai",
+            "model_name": "Creta",
+            "fuel_type": "petrol",
+            "is_commercial": false,
+            "variant_name": "S (O) 1.5 Petrol CVT Knight Edition",
+            "ex_showroom_price": 100000.0
+        },
+        "user_details": {
+            "user_id": "535178",
+            "name": "Jayesh Mali",
+            "phone": "6000800643",
+            "email": "jayesh.mali@acko.tech",
+            "address": {
+                "pin_code": 560038
+            }
+        }
+    },
+    {
+        "id": "b96767d5-65d5-4f2a-b60a-8adc3b271b70",
+        "proposal_id": "0994c945-3368-407f-a036-9b84d39d2e7c",
+        "policy_ekey": "b96767d5-65d5-4f2a-b60a-8adc3b271b70",
+        "maverick_policy_uuid": "b96767d5-65d5-4f2a-b60a-8adc3b271b70",
+        "policy_number": "BA1056/00",
+        "version": "1",
+        "policy_status": "created",
+        "system_type": "NEW",
+        "created_on": "2026-05-19T16:12:14.271Z",
+        "updated_on": "2026-05-19T16:12:14.271Z",
+        "plan": {
+            "id": "a000cf2b-f202-4ee7-a741-8b6d5ce528da",
+            "product": "car",
+            "intermediary_id": 218,
+            "premium": {
+                "amount": 17758.895,
+                "breakup": {
+                    "gross_premium": 17758.895,
+                    "net_premium": 17758.895,
+                    "tax": 0.0,
+                    "discount": 0.0,
+                    "loading": 0.0
+                }
+            },
+            "covers": [
+                {
+                    "id": "own_damage",
+                    "cover_type": "own_damage",
+                    "cover_version": 1,
+                    "premium": {
+                        "amount": 550.0,
+                        "breakup": {
+                            "net_premium": 550.0,
+                            "discount": 0.0,
+                            "tax": 0.0
+                        }
+                    },
+                    "meta": {}
+                }
+            ]
+        },
+        "asset": {
+            "variant_id": "12323",
+            "variant_ekey": "99T4RZF1F4RmFr7mE7HhaA",
+            "registration_number": "GJ06PN5933",
+            "engine_number": "ENG12345",
+            "chassis_number": "CHS12345",
+            "vehicle_type": "private",
+            "is_new": false,
+            "registration_year": 2026,
+            "manufacturing_year": 2026,
+            "make_name": "Hyundai",
+            "model_name": "Creta",
+            "fuel_type": "petrol",
+            "is_commercial": false,
+            "variant_name": "S (O) 1.5 Petrol CVT Knight Edition",
+            "ex_showroom_price": 100000.0
+        },
+        "user_details": {
+            "user_id": "535178",
+            "name": "Jayesh Mali",
+            "phone": "6000800643",
+            "email": "jayesh.mali@acko.tech",
+            "address": {
+                "pin_code": 560038
+            }
+        }
+    },
+    {
+        "id": "8e092c84-f3c7-4599-abad-6cb2345c387d",
+        "proposal_id": "0994c945-3368-407f-a036-9b84d39d2e7c",
+        "policy_ekey": "8e092c84-f3c7-4599-abad-6cb2345c387d",
+        "maverick_policy_uuid": "8e092c84-f3c7-4599-abad-6cb2345c387d",
+        "policy_number": "BA1056/00",
+        "version": "1",
+        "policy_status": "created",
+        "system_type": "NEW",
+        "created_on": "2026-05-19T16:12:14.271Z",
+        "updated_on": "2026-05-19T16:12:14.271Z",
+        "plan": {
+            "id": "892cd9f4-19cf-4286-a6c8-efc96d83c085",
+            "product": "car",
+            "intermediary_id": 218,
+            "premium": {
+                "amount": 17758.895,
+                "breakup": {
+                    "gross_premium": 17758.895,
+                    "net_premium": 17758.895,
+                    "tax": 0.0,
+                    "discount": 0.0,
+                    "loading": 0.0
+                }
+            },
+            "covers": [
+                {
+                    "id": "own_damage",
+                    "cover_type": "own_damage",
+                    "cover_version": 1,
+                    "premium": {
+                        "amount": 550.0,
+                        "breakup": {
+                            "net_premium": 550.0,
+                            "discount": 0.0,
+                            "tax": 0.0
+                        }
+                    },
+                    "meta": {}
+                }
+            ]
+        },
+        "asset": {
+            "variant_id": "12323",
+            "variant_ekey": "99T4RZF1F4RmFr7mE7HhaA",
+            "registration_number": "GJ06PN5933",
+            "engine_number": "ENG12345",
+            "chassis_number": "CHS12345",
+            "vehicle_type": "private",
+            "is_new": false,
+            "registration_year": 2026,
+            "manufacturing_year": 2026,
+            "make_name": "Hyundai",
+            "model_name": "Creta",
+            "fuel_type": "petrol",
+            "is_commercial": false,
+            "variant_name": "S (O) 1.5 Petrol CVT Knight Edition",
+            "ex_showroom_price": 100000.0
+        },
+        "user_details": {
+            "user_id": "535178",
+            "name": "Jayesh Mali",
+            "phone": "6000800643",
+            "email": "jayesh.mali@acko.tech",
+            "address": {
+                "pin_code": 560038
+            }
+        }
+    },
+    {
+        "id": "0136996a-6d6b-4774-ae9d-6a58987ee7f3",
+        "proposal_id": "0994c945-3368-407f-a036-9b84d39d2e7c",
+        "policy_ekey": "0136996a-6d6b-4774-ae9d-6a58987ee7f3",
+        "maverick_policy_uuid": "0136996a-6d6b-4774-ae9d-6a58987ee7f3",
+        "policy_number": "BA1056/00",
+        "version": "1",
+        "policy_status": "created",
+        "system_type": "NEW",
+        "created_on": "2026-05-19T16:12:14.271Z",
+        "updated_on": "2026-05-19T16:12:14.271Z",
+        "plan": {
+            "id": "bdb044bc-38dc-451c-a6ba-bffe456deebd",
+            "product": "car",
+            "intermediary_id": 218,
+            "premium": {
+                "amount": 17758.895,
+                "breakup": {
+                    "gross_premium": 17758.895,
+                    "net_premium": 17758.895,
+                    "tax": 0.0,
+                    "discount": 0.0,
+                    "loading": 0.0
+                }
+            },
+            "covers": [
+                {
+                    "id": "own_damage",
+                    "cover_type": "own_damage",
+                    "cover_version": 1,
+                    "premium": {
+                        "amount": 550.0,
+                        "breakup": {
+                            "net_premium": 550.0,
+                            "discount": 0.0,
+                            "tax": 0.0
+                        }
+                    },
+                    "meta": {}
+                }
+            ]
+        },
+        "asset": {
+            "variant_id": "12323",
+            "variant_ekey": "99T4RZF1F4RmFr7mE7HhaA",
+            "registration_number": "GJ06PN5933",
+            "engine_number": "ENG12345",
+            "chassis_number": "CHS12345",
+            "vehicle_type": "private",
+            "is_new": false,
+            "registration_year": 2026,
+            "manufacturing_year": 2026,
+            "make_name": "Hyundai",
+            "model_name": "Creta",
+            "fuel_type": "petrol",
+            "is_commercial": false,
+            "variant_name": "S (O) 1.5 Petrol CVT Knight Edition",
+            "ex_showroom_price": 100000.0
+        },
+        "user_details": {
+            "user_id": "535178",
+            "name": "Jayesh Mali",
+            "phone": "6000800643",
+            "email": "jayesh.mali@acko.tech",
+            "address": {
+                "pin_code": 560038
+            }
+        }
+    },
+    {
+        "id": "2b291fd0-9f91-4707-b0ed-f2990dc3cafb",
+        "proposal_id": "0994c945-3368-407f-a036-9b84d39d2e7c",
+        "policy_ekey": "2b291fd0-9f91-4707-b0ed-f2990dc3cafb",
+        "maverick_policy_uuid": "2b291fd0-9f91-4707-b0ed-f2990dc3cafb",
+        "policy_number": "BA1056/00",
+        "version": "1",
+        "policy_status": "created",
+        "system_type": "NEW",
+        "created_on": "2026-05-19T16:12:14.271Z",
+        "updated_on": "2026-05-19T16:12:14.271Z",
+        "plan": {
+            "id": "c88edf54-0b47-4c37-a4f1-40f9ff174a56",
+            "product": "car",
+            "intermediary_id": 218,
+            "premium": {
+                "amount": 17758.895,
+                "breakup": {
+                    "gross_premium": 17758.895,
+                    "net_premium": 17758.895,
+                    "tax": 0.0,
+                    "discount": 0.0,
+                    "loading": 0.0
+                }
+            },
+            "covers": [
+                {
+                    "id": "own_damage",
+                    "cover_type": "own_damage",
+                    "cover_version": 1,
+                    "premium": {
+                        "amount": 550.0,
+                        "breakup": {
+                            "net_premium": 550.0,
+                            "discount": 0.0,
+                            "tax": 0.0
+                        }
+                    },
+                    "meta": {}
+                }
+            ]
+        },
+        "asset": {
+            "variant_id": "12323",
+            "variant_ekey": "99T4RZF1F4RmFr7mE7HhaA",
+            "registration_number": "GJ06PN5933",
+            "engine_number": "ENG12345",
+            "chassis_number": "CHS12345",
+            "vehicle_type": "private",
+            "is_new": false,
+            "registration_year": 2026,
+            "manufacturing_year": 2026,
+            "make_name": "Hyundai",
+            "model_name": "Creta",
+            "fuel_type": "petrol",
+            "is_commercial": false,
+            "variant_name": "S (O) 1.5 Petrol CVT Knight Edition",
+            "ex_showroom_price": 100000.0
+        },
+        "user_details": {
+            "user_id": "535178",
+            "name": "Jayesh Mali",
+            "phone": "6000800643",
+            "email": "jayesh.mali@acko.tech",
+            "address": {
+                "pin_code": 560038
+            }
+        }
+    },
+    {
+        "id": "a9d4bc6c-8528-4740-9775-0871b87cc435",
+        "proposal_id": "0994c945-3368-407f-a036-9b84d39d2e7c",
+        "policy_ekey": "a9d4bc6c-8528-4740-9775-0871b87cc435",
+        "maverick_policy_uuid": "a9d4bc6c-8528-4740-9775-0871b87cc435",
+        "policy_number": "BA1056/00",
+        "version": "1",
+        "policy_status": "created",
+        "system_type": "NEW",
+        "created_on": "2026-05-19T16:12:14.271Z",
+        "updated_on": "2026-05-19T16:12:14.271Z",
+        "plan": {
+            "id": "bd9e1887-0af7-4091-81b0-26df8d559e78",
+            "product": "car",
+            "intermediary_id": 218,
+            "premium": {
+                "amount": 17758.895,
+                "breakup": {
+                    "gross_premium": 17758.895,
+                    "net_premium": 17758.895,
+                    "tax": 0.0,
+                    "discount": 0.0,
+                    "loading": 0.0
+                }
+            },
+            "covers": [
+                {
+                    "id": "own_damage",
+                    "cover_type": "own_damage",
+                    "cover_version": 1,
+                    "premium": {
+                        "amount": 550.0,
+                        "breakup": {
+                            "net_premium": 550.0,
+                            "discount": 0.0,
+                            "tax": 0.0
+                        }
+                    },
+                    "meta": {}
+                }
+            ]
+        },
+        "asset": {
+            "variant_id": "12323",
+            "variant_ekey": "99T4RZF1F4RmFr7mE7HhaA",
+            "registration_number": "GJ06PN5933",
+            "engine_number": "ENG12345",
+            "chassis_number": "CHS12345",
+            "vehicle_type": "private",
+            "is_new": false,
+            "registration_year": 2026,
+            "manufacturing_year": 2026,
+            "make_name": "Hyundai",
+            "model_name": "Creta",
+            "fuel_type": "petrol",
+            "is_commercial": false,
+            "variant_name": "S (O) 1.5 Petrol CVT Knight Edition",
+            "ex_showroom_price": 100000.0
+        },
+        "user_details": {
+            "user_id": "535178",
+            "name": "Jayesh Mali",
+            "phone": "6000800643",
+            "email": "jayesh.mali@acko.tech",
+            "address": {
+                "pin_code": 560038
+            }
+        }
+    },
+    {
+        "id": "de4a1233-7c68-4a53-8c47-9ca22a3c2c11",
+        "proposal_id": "0994c945-3368-407f-a036-9b84d39d2e7c",
+        "policy_ekey": "de4a1233-7c68-4a53-8c47-9ca22a3c2c11",
+        "maverick_policy_uuid": "de4a1233-7c68-4a53-8c47-9ca22a3c2c11",
+        "policy_number": "BA1056/00",
+        "version": "1",
+        "policy_status": "created",
+        "system_type": "NEW",
+        "created_on": "2026-05-19T16:12:14.271Z",
+        "updated_on": "2026-05-19T16:12:14.271Z",
+        "plan": {
+            "id": "b63d6007-3465-46bb-9e05-1987bef61cce",
+            "product": "car",
+            "intermediary_id": 218,
+            "premium": {
+                "amount": 17758.895,
+                "breakup": {
+                    "gross_premium": 17758.895,
+                    "net_premium": 17758.895,
+                    "tax": 0.0,
+                    "discount": 0.0,
+                    "loading": 0.0
+                }
+            },
+            "covers": [
+                {
+                    "id": "personal_accident",
+                    "cover_type": "personal_accident",
+                    "cover_version": 1,
+                    "meta": {}
+                }
+            ]
+        },
+        "asset": {
+            "variant_id": "12323",
+            "variant_ekey": "99T4RZF1F4RmFr7mE7HhaA",
+            "registration_number": "GJ06PN5933",
+            "engine_number": "ENG12345",
+            "chassis_number": "CHS12345",
+            "vehicle_type": "private",
+            "is_new": false,
+            "registration_year": 2026,
+            "manufacturing_year": 2026,
+            "make_name": "Hyundai",
+            "model_name": "Creta",
+            "fuel_type": "petrol",
+            "is_commercial": false,
+            "variant_name": "S (O) 1.5 Petrol CVT Knight Edition",
+            "ex_showroom_price": 100000.0
+        },
+        "user_details": {
+            "user_id": "535178",
+            "name": "Jayesh Mali",
+            "phone": "6000800643",
+            "email": "jayesh.mali@acko.tech",
+            "address": {
+                "pin_code": 560038
+            }
+        }
+    },
+    {
+        "id": "6f8d59a4-e8f1-4d96-99dd-66e8b383e97f",
+        "proposal_id": "0994c945-3368-407f-a036-9b84d39d2e7c",
+        "policy_ekey": "6f8d59a4-e8f1-4d96-99dd-66e8b383e97f",
+        "maverick_policy_uuid": "6f8d59a4-e8f1-4d96-99dd-66e8b383e97f",
+        "policy_number": "BA1056/00",
+        "version": "1",
+        "policy_status": "created",
+        "system_type": "NEW",
+        "created_on": "2026-05-19T16:12:14.271Z",
+        "updated_on": "2026-05-19T16:12:14.271Z",
+        "plan": {
+            "id": "8672a29b-49cb-418a-a53a-a1d3a4bbd314",
+            "product": "car",
+            "intermediary_id": 218,
+            "premium": {
+                "amount": 17758.895,
+                "breakup": {
+                    "gross_premium": 17758.895,
+                    "net_premium": 17758.895,
+                    "tax": 0.0,
+                    "discount": 0.0,
+                    "loading": 0.0
+                }
+            },
+            "covers": [
+                {
+                    "id": "third_party",
+                    "cover_type": "third_party",
+                    "cover_version": 1,
+                    "meta": {}
+                }
+            ]
+        },
+        "asset": {
+            "variant_id": "12323",
+            "variant_ekey": "99T4RZF1F4RmFr7mE7HhaA",
+            "registration_number": "GJ06PN5933",
+            "engine_number": "ENG12345",
+            "chassis_number": "CHS12345",
+            "vehicle_type": "private",
+            "is_new": false,
+            "registration_year": 2026,
+            "manufacturing_year": 2026,
+            "make_name": "Hyundai",
+            "model_name": "Creta",
+            "fuel_type": "petrol",
+            "is_commercial": false,
+            "variant_name": "S (O) 1.5 Petrol CVT Knight Edition",
+            "ex_showroom_price": 100000.0
+        },
+        "user_details": {
+            "user_id": "535178",
+            "name": "Jayesh Mali",
+            "phone": "6000800643",
+            "email": "jayesh.mali@acko.tech",
+            "address": {
+                "pin_code": 560038
+            }
+        }
+    },
+    {
+        "id": "4b55a739-d9f0-49be-bfa3-52599541f7fe",
+        "proposal_id": "0994c945-3368-407f-a036-9b84d39d2e7c",
+        "policy_ekey": "4b55a739-d9f0-49be-bfa3-52599541f7fe",
+        "maverick_policy_uuid": "4b55a739-d9f0-49be-bfa3-52599541f7fe",
+        "policy_number": "BA1056/00",
+        "version": "1",
+        "policy_status": "created",
+        "system_type": "NEW",
+        "created_on": "2026-05-19T16:12:14.271Z",
+        "updated_on": "2026-05-19T16:12:14.271Z",
+        "plan": {
+            "id": "22cf28ba-305a-4a1a-9e46-a155448255e2",
+            "product": "car",
+            "intermediary_id": 218,
+            "premium": {
+                "amount": 17758.895,
+                "breakup": {
+                    "gross_premium": 17758.895,
+                    "net_premium": 17758.895,
+                    "tax": 0.0,
+                    "discount": 0.0,
+                    "loading": 0.0
+                }
+            },
+            "covers": [
+                {
+                    "id": "third_party",
+                    "cover_type": "third_party",
+                    "cover_version": 1,
+                    "meta": {}
+                }
+            ]
+        },
+        "asset": {
+            "variant_id": "12323",
+            "variant_ekey": "99T4RZF1F4RmFr7mE7HhaA",
+            "registration_number": "GJ06PN5933",
+            "engine_number": "ENG12345",
+            "chassis_number": "CHS12345",
+            "vehicle_type": "private",
+            "is_new": false,
+            "registration_year": 2026,
+            "manufacturing_year": 2026,
+            "make_name": "Hyundai",
+            "model_name": "Creta",
+            "fuel_type": "petrol",
+            "is_commercial": false,
+            "variant_name": "S (O) 1.5 Petrol CVT Knight Edition",
+            "ex_showroom_price": 100000.0
+        },
+        "user_details": {
+            "user_id": "535178",
+            "name": "Jayesh Mali",
+            "phone": "6000800643",
+            "email": "jayesh.mali@acko.tech",
+            "address": {
+                "pin_code": 560038
+            }
+        }
+    }
+]

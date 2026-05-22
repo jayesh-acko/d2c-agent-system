@@ -1,0 +1,1864 @@
+
+curl 'https://www.ackodev.com/auto-post-payment/bff-service/sdui/api/v1/next-node' \
+  -H 'accept: application/json, text/plain, */*' \
+  -H 'accept-language: en-US,en;q=0.9' \
+  -H 'cache-control: no-cache' \
+  -H 'content-type: application/json' \
+  -b '<COOKIE_HEADER_REDACTED>' \
+  -H 'origin: https://www.ackodev.com' \
+  -H 'pragma: no-cache' \
+  -H 'priority: u=1, i' \
+  -H 'referer: https://www.ackodev.com/gi/auto-post-payment/update-details?hide_app_bar=true&proposal_ekey=92pDQH_gXzEGQbM7MyK3CQ&payment_loader=true&is_new_car=true&status=success&order_id=mpc8ahxg6U8ZIGNLCM0T' \
+  -H 'sec-ch-ua: "Chromium";v="148", "Google Chrome";v="148", "Not/A)Brand";v="99"' \
+  -H 'sec-ch-ua-mobile: ?0' \
+  -H 'sec-ch-ua-platform: "macOS"' \
+  -H 'sec-fetch-dest: empty' \
+  -H 'sec-fetch-mode: cors' \
+  -H 'sec-fetch-site: same-origin' \
+  -H 'user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36' \
+  -H 'x-source-id: STORE-FRONTEND' \
+  --data-raw '{"current_node":"entry_node","expected_node":null,"journey":"new_vehicle","data":{"proposal_ekey":"92pDQH_gXzEGQbM7MyK3CQ","policy_ekey":null,"isIos":false,"origin":"acko_new_car","isAdvisor":false,"appVersion":"","is_mobile":false,"platform":"web","product_key":"car"}}'
+
+response
+{
+    "url": {
+        "base_path": "update-details",
+        "host_name": "",
+        "query_params": {
+            "origin": "acko_new_car",
+            "product": "car",
+            "is_new_car": true,
+            "proposal_ekey": "92pDQH_gXzEGQbM7MyK3CQ"
+        }
+    },
+    "children": [
+        {
+            "id": "sdui_common_data",
+            "data": {
+                "props": {
+                    "is_visible": false,
+                    "payloadData": {
+                        "userData": {
+                            "ekey": "L5KCXfK32YNmUF_VVNfCZA",
+                            "name": "",
+                            "phone": "6077778878",
+                            "email": null,
+                            "amazon_prime": false,
+                            "whatsapp_optin": true,
+                            "date_of_birth": null,
+                            "gender": "",
+                            "addresses": [],
+                            "is_amazon": false
+                        },
+                        "required_fields": [
+                            "policy_details_validation_name_input",
+                            "policy_details_validation_engine_number_input",
+                            "policy_details_validation_chassis_number_input",
+                            "policy_details_validation_gst_field_input"
+                        ]
+                    }
+                }
+            },
+            "type": "sdui_common_props"
+        },
+        {
+            "id": "policy_details_validation_layout",
+            "data": {
+                "props": {
+                    "styles": {
+                        "endorsement": {
+                            "border": "1px solid #EFE9FB",
+                            "height": "max-content"
+                        }
+                    },
+                    "is_visible": true,
+                    "userDataPath": "sdui_common_data.props.payloadData.userData"
+                }
+            },
+            "type": "layout",
+            "actions": {
+                "on_load": [
+                    {
+                        "args": {
+                            "type": "PAGE_EVENT",
+                            "payload": {
+                                "email": null,
+                                "phone": "6077778878",
+                                "stage": "post_payment_policy_details_validation",
+                                "journey": "new car",
+                                "page_name": "policy_details_validation",
+                                "view_name": "view_page_policy_details_validation",
+                                "view_type": "view_page",
+                                "proposal_id": "92pDQH_gXzEGQbM7MyK3CQ",
+                                "is_acko_customer": "",
+                                "registration_number": null,
+                                "is_rc_name_autofilled": false
+                            },
+                            "eventName": "view"
+                        },
+                        "type": "triggerSegmentEvent"
+                    }
+                ]
+            },
+            "children": [
+                {
+                    "id": "policy_details_validation_header",
+                    "data": {
+                        "props": {
+                            "path": "/images/self-pi/shield_correct.svg",
+                            "title": "Just add a few important details, and we’ll send it to you",
+                            "status": "Your policy is almost ready",
+                            "styles": {
+                                "background": "linear-gradient(90deg, #fbf3fc 0%, #ededff 100%)",
+                                "border-radius": "16px 16px 0 0",
+                                "margin-bottom": "-20px",
+                                "padding-bottom": "52px"
+                            },
+                            "firstName": null,
+                            "is_visible": true,
+                            "showCloseIcon": false
+                        }
+                    },
+                    "type": "body_card",
+                    "actions": {
+                        "on_close": [
+                            {
+                                "args": {
+                                    "id": "policy_details_validation_confirm_close_modal",
+                                    "visibility": true
+                                },
+                                "type": "updateVisibility"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": "policy_details_validation_name",
+                    "data": {
+                        "props": {
+                            "title": "Your Full Name",
+                            "styles": {
+                                "zIndex": "1",
+                                "position": "relative",
+                                "border-radius": "0px"
+                            },
+                            "subText1": "Enter vehicle owner’s full name",
+                            "is_visible": true
+                        }
+                    },
+                    "type": "title_with_input",
+                    "children": [
+                        {
+                            "id": "policy_details_validation_name_input",
+                            "data": {
+                                "props": {
+                                    "name": "",
+                                    "type": "text",
+                                    "value": "",
+                                    "disabled": false,
+                                    "validate": {
+                                        "regex": "^[a-zA-Z]+([ '-][a-zA-Z]+)*$",
+                                        "isOptional": false,
+                                        "invalidError": "Enter a valid name",
+                                        "requiredError": "Please enter the name"
+                                    },
+                                    "className": "input_element",
+                                    "is_visible": true,
+                                    "payloadData": {
+                                        "name": "full_name"
+                                    },
+                                    "placeholder": "Full name",
+                                    "defaultValue": ""
+                                }
+                            },
+                            "type": "inputfield",
+                            "actions": {
+                                "on_blur": [
+                                    {
+                                        "args": {
+                                            "id": "policy_details_validation_name_input",
+                                            "dataAttribute": "full_name"
+                                        },
+                                        "type": "updateName"
+                                    },
+                                    {
+                                        "args": {
+                                            "name": "full_name"
+                                        },
+                                        "type": "updatePayload"
+                                    }
+                                ],
+                                "on_load": [
+                                    {
+                                        "args": {
+                                            "name": "full_name"
+                                        },
+                                        "type": "updatePayload"
+                                    }
+                                ],
+                                "on_click": [
+                                    {
+                                        "args": {
+                                            "id": "policy_details_validation_name_modal",
+                                            "visibility": true
+                                        },
+                                        "type": "updateVisibility"
+                                    },
+                                    {
+                                        "args": {
+                                            "type": "TRACK_EVENT",
+                                            "payload": {
+                                                "email": null,
+                                                "phone": "6077778878",
+                                                "stage": "post_payment_policy_details_validation",
+                                                "journey": "new car",
+                                                "user_id": "",
+                                                "language": "",
+                                                "from_page": "",
+                                                "logged_in": "",
+                                                "page_name": "policy_details_validation",
+                                                "tracker_id": "",
+                                                "action_name": "tap_change_policy_name",
+                                                "action_type": "tap_btn",
+                                                "proposal_id": "92pDQH_gXzEGQbM7MyK3CQ",
+                                                "is_acko_customer": "",
+                                                "registration_number": null
+                                            },
+                                            "eventName": "action"
+                                        },
+                                        "type": "triggerSegmentEvent"
+                                    }
+                                ],
+                                "on_exception": [
+                                    {
+                                        "args": {
+                                            "type": "TRACK_EVENT",
+                                            "payload": {
+                                                "email": null,
+                                                "phone": "6077778878",
+                                                "stage": "Post_payment_policy_details_validation",
+                                                "journey": "new car",
+                                                "page_name": "policy_details_validation",
+                                                "proposal_id": "92pDQH_gXzEGQbM7MyK3CQ",
+                                                "exception_name": "invalid_name",
+                                                "exception_type": "user_input_error",
+                                                "is_acko_customer": "",
+                                                "registration_number": null
+                                            },
+                                            "eventName": "exception"
+                                        },
+                                        "type": "triggerSegmentEvent"
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "id": "policy_details_validation_email",
+                    "data": {
+                        "props": {
+                            "title": "Your Email",
+                            "styles": {
+                                "zIndex": "1",
+                                "position": "relative",
+                                "border-radius": "0px"
+                            },
+                            "is_visible": true
+                        }
+                    },
+                    "type": "title_with_input",
+                    "children": [
+                        {
+                            "id": "policy_details_validation_email_input",
+                            "data": {
+                                "props": {
+                                    "name": "",
+                                    "type": "text",
+                                    "value": "",
+                                    "disabled": false,
+                                    "validate": {
+                                        "regex": "^[A-Z0-9._%+-]+@[A-Z0-9.-]+\\.[A-Z]{2,4}$",
+                                        "isOptional": false,
+                                        "invalidError": "Enter a valid email",
+                                        "requiredError": "Please enter the email"
+                                    },
+                                    "className": "input_element",
+                                    "is_visible": true,
+                                    "payloadData": {
+                                        "name": "email_id"
+                                    },
+                                    "placeholder": "E.g: abc@gmail.com",
+                                    "defaultValue": ""
+                                }
+                            },
+                            "type": "inputfield",
+                            "actions": {
+                                "on_blur": [
+                                    {
+                                        "args": {
+                                            "id": "policy_details_validation_email_input",
+                                            "dataAttribute": "email_id"
+                                        },
+                                        "type": "updateName"
+                                    },
+                                    {
+                                        "args": {
+                                            "name": "email_id"
+                                        },
+                                        "type": "updatePayload"
+                                    }
+                                ],
+                                "on_load": [
+                                    {
+                                        "args": {
+                                            "name": "email_id"
+                                        },
+                                        "type": "updatePayload"
+                                    }
+                                ],
+                                "on_click": [
+                                    {
+                                        "args": {
+                                            "id": "policy_details_validation_email_modal",
+                                            "visibility": true
+                                        },
+                                        "type": "updateVisibility"
+                                    },
+                                    {
+                                        "args": {
+                                            "type": "TRACK_EVENT",
+                                            "payload": {
+                                                "email": null,
+                                                "phone": "6077778878",
+                                                "stage": "post_payment_policy_details_validation",
+                                                "journey": "new car",
+                                                "user_id": "",
+                                                "language": "",
+                                                "from_page": "",
+                                                "logged_in": "",
+                                                "page_name": "policy_details_validation",
+                                                "tracker_id": "",
+                                                "action_name": "tap_change_policy_email",
+                                                "action_type": "tap_btn",
+                                                "proposal_id": "92pDQH_gXzEGQbM7MyK3CQ",
+                                                "is_acko_customer": "",
+                                                "registration_number": null
+                                            },
+                                            "eventName": "action"
+                                        },
+                                        "type": "triggerSegmentEvent"
+                                    }
+                                ],
+                                "on_exception": [
+                                    {
+                                        "args": {
+                                            "type": "TRACK_EVENT",
+                                            "payload": {
+                                                "email": null,
+                                                "phone": "6077778878",
+                                                "stage": "Post_payment_policy_details_validation",
+                                                "journey": "new car",
+                                                "page_name": "policy_details_validation",
+                                                "proposal_id": "92pDQH_gXzEGQbM7MyK3CQ",
+                                                "exception_name": "invalid_email",
+                                                "exception_type": "user_input_error",
+                                                "is_acko_customer": "",
+                                                "registration_number": null
+                                            },
+                                            "eventName": "exception"
+                                        },
+                                        "type": "triggerSegmentEvent"
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "id": "policy_details_validation_policy_start_date",
+                    "data": {
+                        "props": {
+                            "title": "Policy start date",
+                            "styles": {
+                                "position": "relative",
+                                "border-radius": "0px"
+                            },
+                            "subText1": "We suggest choosing your car delivery date as the policy start date. You can always change it on the ACKO app.",
+                            "is_visible": true
+                        }
+                    },
+                    "type": "title_with_input",
+                    "children": [
+                        {
+                            "id": "policy_details_validation_policy_start_date_input",
+                            "data": {
+                                "props": {
+                                    "id": "policy_details_validation_policy_start_date_input",
+                                    "name": "policy_holder_policy_start_date",
+                                    "type": "date",
+                                    "value": "",
+                                    "disabled": false,
+                                    "validate": {
+                                        "isOptional": false,
+                                        "invalidError": "Please select a valid Policy start date in dd-MMM-yyyy format",
+                                        "requiredError": "Please select Policy start date"
+                                    },
+                                    "className": "input_element",
+                                    "is_visible": true,
+                                    "payloadData": {
+                                        "name": "policy_start_date"
+                                    },
+                                    "placeholder": "Policy start date",
+                                    "defaultValue": "",
+                                    "multipleLineSupport": true
+                                }
+                            },
+                            "type": "policy_start_input",
+                            "actions": {
+                                "on_blur": [
+                                    {
+                                        "args": {
+                                            "id": "policy_details_validation_policy_start_date_input",
+                                            "dataAttribute": ""
+                                        },
+                                        "type": "updateName"
+                                    },
+                                    {
+                                        "args": {
+                                            "name": "policyStartDate"
+                                        },
+                                        "type": "updatePayload"
+                                    }
+                                ],
+                                "on_load": [
+                                    {
+                                        "args": {
+                                            "name": "policy_start_date"
+                                        },
+                                        "type": "updatePayload"
+                                    }
+                                ],
+                                "on_click": [
+                                    {
+                                        "args": {
+                                            "id": "policy_details_validation_policy_start_date_input",
+                                            "dataAttribute": "policy_start_date"
+                                        },
+                                        "type": "updateName"
+                                    },
+                                    {
+                                        "args": {
+                                            "name": "policy_start_date"
+                                        },
+                                        "type": "updatePayload"
+                                    }
+                                ],
+                                "on_exception": [
+                                    {
+                                        "args": {
+                                            "type": "TRACK_EVENT",
+                                            "payload": {
+                                                "email": null,
+                                                "phone": "6077778878",
+                                                "stage": "Post_payment_policy_details_validation",
+                                                "journey": "new car",
+                                                "page_name": "policy_details_validation",
+                                                "proposal_id": "92pDQH_gXzEGQbM7MyK3CQ",
+                                                "exception_name": "invalid_policy_start_date",
+                                                "exception_type": "user_input_error",
+                                                "is_acko_customer": "",
+                                                "registration_number": null
+                                            },
+                                            "eventName": "exception"
+                                        },
+                                        "type": "triggerSegmentEvent"
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "id": "policy_details_validation_engine_chassis_number",
+                    "data": {
+                        "props": {
+                            "title": "Engine and chassis number",
+                            "styles": {
+                                "border-radius": "0px"
+                            },
+                            "product": "car",
+                            "subText1": "You can get them from your car invoice or dealer.",
+                            "subText2": "Why are they required?",
+                            "validate": {
+                                "regex": "^[A-Z0-9._%+-]+@[A-Z0-9.-]+\\.[A-Z]{2,4}$",
+                                "isOptional": false,
+                                "invalidError": "Please select valid engine and chassis number",
+                                "requiredError": "Please select valid engine and chassis number"
+                            },
+                            "is_visible": true,
+                            "component_id": "engine_chassis_id"
+                        }
+                    },
+                    "type": "title_with_input",
+                    "actions": {
+                        "on_load": [
+                            {
+                                "args": {
+                                    "type": "PAGE_EVENT",
+                                    "payload": {
+                                        "email": null,
+                                        "phone": "6077778878",
+                                        "stage": "post_payment_policy_details_validation",
+                                        "journey": "new car",
+                                        "page_name": "policy_details_validation",
+                                        "view_name": "view_engine_chassis_number",
+                                        "view_type": "view_question",
+                                        "proposal_id": "92pDQH_gXzEGQbM7MyK3CQ",
+                                        "is_acko_customer": "",
+                                        "registration_number": null
+                                    },
+                                    "eventName": "view"
+                                },
+                                "type": "triggerSegmentEvent"
+                            }
+                        ],
+                        "on_click": [
+                            {
+                                "args": {
+                                    "id": "policy_details_validation_engine_chassis_modal",
+                                    "visibility": true
+                                },
+                                "type": "updateVisibility"
+                            }
+                        ]
+                    },
+                    "children": [
+                        {
+                            "id": "policy_details_validation_engine_number_input",
+                            "data": {
+                                "props": {
+                                    "name": "",
+                                    "type": "text",
+                                    "value": "",
+                                    "validate": {
+                                        "regex": "^[-A-Z0-9/*.]{5,26}$",
+                                        "isOptional": false,
+                                        "invalidError": "Enter a valid engine number.",
+                                        "requiredError": "Please enter engine number."
+                                    },
+                                    "is_visible": true,
+                                    "payloadData": {
+                                        "name": "engine_number"
+                                    },
+                                    "placeholder": "Engine/Motor number",
+                                    "defaultValue": ""
+                                }
+                            },
+                            "type": "inputfield",
+                            "actions": {
+                                "on_blur": [
+                                    {
+                                        "args": {
+                                            "id": "policy_details_validation_engine_number_input",
+                                            "dataAttribute": "engine_number"
+                                        },
+                                        "type": "updateName"
+                                    },
+                                    {
+                                        "args": {
+                                            "name": "engine_number"
+                                        },
+                                        "type": "updatePayload"
+                                    }
+                                ],
+                                "on_load": [
+                                    {
+                                        "args": {
+                                            "name": "engine_number"
+                                        },
+                                        "type": "updatePayload"
+                                    }
+                                ],
+                                "on_exception": [
+                                    {
+                                        "args": {
+                                            "type": "TRACK_EVENT",
+                                            "payload": {
+                                                "email": null,
+                                                "phone": "6077778878",
+                                                "stage": "Post_payment_policy_details_validation",
+                                                "journey": "new car",
+                                                "page_name": "policy_details_validation",
+                                                "proposal_id": "92pDQH_gXzEGQbM7MyK3CQ",
+                                                "exception_name": "invalid_engine_number",
+                                                "exception_type": "user_input_error",
+                                                "is_acko_customer": "",
+                                                "registration_number": null
+                                            },
+                                            "eventName": "exception"
+                                        },
+                                        "type": "triggerSegmentEvent"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "id": "policy_details_validation_chassis_number_input",
+                            "data": {
+                                "props": {
+                                    "name": "",
+                                    "type": "text",
+                                    "value": "",
+                                    "validate": {
+                                        "regex": "^[A-Z0-9-/\\*~]{5,26}$",
+                                        "isOptional": false,
+                                        "invalidError": "Enter a valid chassis number.",
+                                        "requiredError": "Please enter chassis number"
+                                    },
+                                    "is_visible": true,
+                                    "payloadData": {
+                                        "name": "chassis_number"
+                                    },
+                                    "placeholder": "Chassis number",
+                                    "defaultValue": ""
+                                }
+                            },
+                            "type": "inputfield",
+                            "actions": {
+                                "on_blur": [
+                                    {
+                                        "args": {
+                                            "id": "policy_details_validation_chassis_number_input",
+                                            "dataAttribute": "chassis_number"
+                                        },
+                                        "type": "updateName"
+                                    },
+                                    {
+                                        "args": {
+                                            "name": "chassis_number"
+                                        },
+                                        "type": "updatePayload"
+                                    }
+                                ],
+                                "on_load": [
+                                    {
+                                        "args": {
+                                            "name": "chassis_number"
+                                        },
+                                        "type": "updatePayload"
+                                    }
+                                ],
+                                "on_exception": [
+                                    {
+                                        "args": {
+                                            "type": "TRACK_EVENT",
+                                            "payload": {
+                                                "email": null,
+                                                "phone": "6077778878",
+                                                "stage": "Post_payment_policy_details_validation",
+                                                "journey": "new car",
+                                                "page_name": "policy_details_validation",
+                                                "proposal_id": "92pDQH_gXzEGQbM7MyK3CQ",
+                                                "exception_name": "invalid_chassis_number",
+                                                "exception_type": "user_input_error",
+                                                "is_acko_customer": "",
+                                                "registration_number": null
+                                            },
+                                            "eventName": "exception"
+                                        },
+                                        "type": "triggerSegmentEvent"
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "id": "policy_details_validation_loan_input",
+                    "data": {
+                        "props": {
+                            "title": "I have taken a car loan",
+                            "styles": {
+                                "zIndex": "1",
+                                "position": "relative",
+                                "border-radius": "0px"
+                            },
+                            "subText1": "This information will help us process your claim faster. Learn more",
+                            "is_visible": true
+                        }
+                    },
+                    "type": "title_with_input",
+                    "children": [
+                        {
+                            "id": "policy_details_validation_loan_input",
+                            "data": {
+                                "props": {
+                                    "options": [
+                                        {
+                                            "label": "Yes",
+                                            "value": "yes"
+                                        },
+                                        {
+                                            "label": "No",
+                                            "value": "no"
+                                        }
+                                    ],
+                                    "is_visible": true,
+                                    "payloadData": {
+                                        "name": "is_loan"
+                                    },
+                                    "placeholder": "E.g: abc@gmail.com",
+                                    "defaultValue": "",
+                                    "multipleLineSupport": true
+                                }
+                            },
+                            "type": "options_input",
+                            "actions": {
+                                "on_load": [
+                                    {
+                                        "args": {
+                                            "name": "is_loan"
+                                        },
+                                        "type": "updatePayload"
+                                    }
+                                ],
+                                "on_click": [
+                                    {
+                                        "args": {
+                                            "id": "policy_details_validation_loan_provider_input",
+                                            "visibility": true
+                                        },
+                                        "type": "updateVisibility"
+                                    },
+                                    {
+                                        "args": {
+                                            "type": "TRACK_EVENT",
+                                            "payload": {
+                                                "email": null,
+                                                "phone": "6077778878",
+                                                "stage": "post_payment_policy_details_validation",
+                                                "journey": "new car",
+                                                "user_id": "",
+                                                "language": "",
+                                                "from_page": "",
+                                                "logged_in": "",
+                                                "page_name": "policy_details_validation",
+                                                "tracker_id": "",
+                                                "action_name": "tap_change_policy_email",
+                                                "action_type": "tap_btn",
+                                                "proposal_id": "92pDQH_gXzEGQbM7MyK3CQ",
+                                                "is_acko_customer": "",
+                                                "registration_number": null
+                                            },
+                                            "eventName": "action"
+                                        },
+                                        "type": "triggerSegmentEvent"
+                                    },
+                                    {
+                                        "args": {
+                                            "id": "policy_details_validation_loan_input",
+                                            "dataAttribute": "is_loan"
+                                        },
+                                        "type": "updateName"
+                                    },
+                                    {
+                                        "args": {
+                                            "name": "is_loan"
+                                        },
+                                        "type": "updatePayload"
+                                    }
+                                ],
+                                "on_exception": [
+                                    {
+                                        "args": {
+                                            "type": "TRACK_EVENT",
+                                            "payload": {
+                                                "email": null,
+                                                "phone": "6077778878",
+                                                "stage": "Post_payment_policy_details_validation",
+                                                "journey": "new car",
+                                                "page_name": "policy_details_validation",
+                                                "proposal_id": "92pDQH_gXzEGQbM7MyK3CQ",
+                                                "exception_name": "invalid_email",
+                                                "exception_type": "user_input_error",
+                                                "is_acko_customer": "",
+                                                "registration_number": null
+                                            },
+                                            "eventName": "exception"
+                                        },
+                                        "type": "triggerSegmentEvent"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "id": "policy_details_validation_loan_provider_input",
+                            "data": {
+                                "props": {
+                                    "name": "",
+                                    "type": "text",
+                                    "value": "",
+                                    "validate": {
+                                        "regex": "",
+                                        "isOptional": false,
+                                        "invalidError": "Enter a valid name",
+                                        "requiredError": "This field is required"
+                                    },
+                                    "is_visible": false,
+                                    "payloadData": {
+                                        "name": "loan_provider"
+                                    },
+                                    "placeholder": "Loan Provider",
+                                    "defaultValue": ""
+                                }
+                            },
+                            "type": "inputfield",
+                            "actions": {
+                                "on_blur": [
+                                    {
+                                        "args": {
+                                            "id": "policy_details_validation_loan_provider_input",
+                                            "dataAttribute": "loan_provider"
+                                        },
+                                        "type": "updateName"
+                                    },
+                                    {
+                                        "args": {
+                                            "name": "loan_provider"
+                                        },
+                                        "type": "updatePayload"
+                                    }
+                                ],
+                                "on_load": [
+                                    {
+                                        "args": {
+                                            "name": "loan_provider"
+                                        },
+                                        "type": "updatePayload"
+                                    }
+                                ],
+                                "on_exception": [
+                                    {
+                                        "args": {
+                                            "type": "TRACK_EVENT",
+                                            "payload": {
+                                                "email": null,
+                                                "phone": "6077778878",
+                                                "stage": "Post_payment_policy_details_validation",
+                                                "journey": "new car",
+                                                "page_name": "policy_details_validation",
+                                                "proposal_id": "92pDQH_gXzEGQbM7MyK3CQ",
+                                                "exception_name": "invalid_loan_prrovider",
+                                                "exception_type": "user_input_error",
+                                                "is_acko_customer": "",
+                                                "registration_number": null
+                                            },
+                                            "eventName": "exception"
+                                        },
+                                        "type": "triggerSegmentEvent"
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "id": "policy_details_validation_pan_number",
+                    "data": {
+                        "props": {
+                            "title": "Your Pan Number",
+                            "styles": {
+                                "zIndex": "1",
+                                "position": "relative",
+                                "margin-top": "8px",
+                                "border-radius": "0px",
+                                "margin-bottom": "12px"
+                            },
+                            "is_visible": false
+                        }
+                    },
+                    "type": "title_with_input",
+                    "children": [
+                        {
+                            "id": "policy_details_validation_pan_number_input",
+                            "data": {
+                                "props": {
+                                    "name": "",
+                                    "type": "text",
+                                    "value": "",
+                                    "disabled": false,
+                                    "validate": {
+                                        "regex": "^[A-Z]{5}[0-9]{4}[A-Z]{1}$",
+                                        "isOptional": false,
+                                        "invalidError": "Enter a valid pan number",
+                                        "requiredError": "Please enter the pan number"
+                                    },
+                                    "className": "input_element",
+                                    "is_visible": true,
+                                    "payloadData": {
+                                        "name": "pan_number"
+                                    },
+                                    "placeholder": "E.g: ABCDE1234F",
+                                    "defaultValue": ""
+                                }
+                            },
+                            "type": "inputfield",
+                            "actions": {
+                                "on_blur": [
+                                    {
+                                        "args": {
+                                            "id": "policy_details_validation_pan_number_input",
+                                            "dataAttribute": "pan_number"
+                                        },
+                                        "type": "updateName"
+                                    },
+                                    {
+                                        "args": {
+                                            "name": "pan_number"
+                                        },
+                                        "type": "updatePayload"
+                                    }
+                                ],
+                                "on_load": [
+                                    {
+                                        "args": {
+                                            "name": "pan_number"
+                                        },
+                                        "type": "updatePayload"
+                                    }
+                                ],
+                                "on_click": [
+                                    {
+                                        "args": {
+                                            "id": "policy_details_validation_pan_number_input",
+                                            "visibility": true
+                                        },
+                                        "type": "updateVisibility"
+                                    },
+                                    {
+                                        "args": {
+                                            "type": "TRACK_EVENT",
+                                            "payload": {
+                                                "email": null,
+                                                "phone": "6077778878",
+                                                "stage": "post_payment_policy_details_validation",
+                                                "journey": "new car",
+                                                "user_id": "",
+                                                "language": "",
+                                                "from_page": "",
+                                                "logged_in": "",
+                                                "page_name": "policy_details_validation",
+                                                "tracker_id": "",
+                                                "action_name": "tap_change_policy_email",
+                                                "action_type": "tap_btn",
+                                                "proposal_id": "92pDQH_gXzEGQbM7MyK3CQ",
+                                                "is_acko_customer": "",
+                                                "registration_number": null
+                                            },
+                                            "eventName": "action"
+                                        },
+                                        "type": "triggerSegmentEvent"
+                                    }
+                                ],
+                                "on_exception": [
+                                    {
+                                        "args": {
+                                            "type": "TRACK_EVENT",
+                                            "payload": {
+                                                "email": null,
+                                                "phone": "6077778878",
+                                                "stage": "Post_payment_policy_details_validation",
+                                                "journey": "new car",
+                                                "page_name": "policy_details_validation",
+                                                "proposal_id": "92pDQH_gXzEGQbM7MyK3CQ",
+                                                "exception_name": "invalid_pan_number",
+                                                "exception_type": "user_input_error",
+                                                "is_acko_customer": "",
+                                                "registration_number": null
+                                            },
+                                            "eventName": "exception"
+                                        },
+                                        "type": "triggerSegmentEvent"
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "id": "policy_details_validation_gst_field",
+                    "data": {
+                        "props": {
+                            "title": "GST number (optional)",
+                            "styles": {
+                                "borderRadius": "0px 0px 16px 16px",
+                                "marginBottom": "20px",
+                                "border-radius": "0px"
+                            },
+                            "is_visible": true
+                        }
+                    },
+                    "type": "title_with_input",
+                    "children": [
+                        {
+                            "id": "policy_details_validation_gst_field_input",
+                            "data": {
+                                "props": {
+                                    "name": "",
+                                    "type": "text",
+                                    "value": "",
+                                    "validate": {
+                                        "regex": "^\\d{2}[A-Z]{5}\\d{4}[A-Z]{1}[A-Z\\d]{1}[Z]{1}[A-Z\\d]{1}$",
+                                        "isOptional": true,
+                                        "invalidError": "Enter a valid GSTIN number.",
+                                        "requiredError": "Please enter GSTIN number"
+                                    },
+                                    "is_visible": true,
+                                    "payloadData": {
+                                        "name": "gst_number"
+                                    },
+                                    "placeholder": "GST number",
+                                    "defaultValue": ""
+                                }
+                            },
+                            "type": "inputfield",
+                            "actions": {
+                                "on_blur": [
+                                    {
+                                        "args": {
+                                            "id": "policy_details_validation_gst_field_input",
+                                            "dataAttribute": "gst_number"
+                                        },
+                                        "type": "updateName"
+                                    },
+                                    {
+                                        "args": {
+                                            "name": "gst_number"
+                                        },
+                                        "type": "updatePayload"
+                                    }
+                                ],
+                                "on_exception": [
+                                    {
+                                        "args": {
+                                            "type": "TRACK_EVENT",
+                                            "payload": {
+                                                "email": null,
+                                                "phone": "6077778878",
+                                                "stage": "Post_payment_policy_details_validation",
+                                                "journey": "new car",
+                                                "page_name": "policy_details_validation",
+                                                "proposal_id": "92pDQH_gXzEGQbM7MyK3CQ",
+                                                "exception_name": "invalid_gst_number",
+                                                "exception_type": "user_input_error",
+                                                "is_acko_customer": "",
+                                                "registration_number": null
+                                            },
+                                            "eventName": "exception"
+                                        },
+                                        "type": "triggerSegmentEvent"
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "id": "policy_details_validation_footer",
+                    "data": {
+                        "props": {
+                            "label": "Confirm",
+                            "cueText": "Submit within 15 days to avoid policy cancellation",
+                            "is_visible": true
+                        }
+                    },
+                    "type": "footer",
+                    "children": [
+                        {
+                            "id": "policy_details_validation_footer_button",
+                            "data": {
+                                "props": {
+                                    "name": "TODO remove this",
+                                    "label": "Confirm",
+                                    "is_visible": true
+                                }
+                            },
+                            "type": "primary_button",
+                            "actions": {
+                                "on_click": [
+                                    {
+                                        "args": {
+                                            "on_reject": [
+                                                {
+                                                    "args": {
+                                                        "showToast": false,
+                                                        "on_success": [
+                                                            {
+                                                                "args": {
+                                                                    "id": "policy_details_validation_confirm_modal",
+                                                                    "parentId": "policy_details_validation_engine_chassis_number",
+                                                                    "gstNumberAttribute": "policy_details_validation_gst_field_input",
+                                                                    "do_not_invoke_modal": false,
+                                                                    "chasisNumberAttribute": "policy_details_validation_chassis_number_input",
+                                                                    "engineNumberAttribute": "policy_details_validation_engine_number_input",
+                                                                    "policyStartDateAttribute": "policy_details_validation_policy_start_date_input"
+                                                                },
+                                                                "type": "submitPolicyDetailsForNewCar"
+                                                            },
+                                                            {
+                                                                "args": {
+                                                                    "type": "TRACK_EVENT",
+                                                                    "payload": {
+                                                                        "email": null,
+                                                                        "phone": "6077778878",
+                                                                        "stage": "post_payment_policy_details_validation",
+                                                                        "journey": "new car",
+                                                                        "user_id": "",
+                                                                        "language": "",
+                                                                        "from_page": "",
+                                                                        "logged_in": "",
+                                                                        "page_name": "policy_details_validation",
+                                                                        "tracker_id": "",
+                                                                        "action_name": "tap_confirm_policy_details",
+                                                                        "action_type": "tap_btn",
+                                                                        "proposal_id": "92pDQH_gXzEGQbM7MyK3CQ",
+                                                                        "is_acko_customer": "",
+                                                                        "registration_number": null
+                                                                    },
+                                                                    "eventName": "action"
+                                                                },
+                                                                "type": "triggerSegmentEvent"
+                                                            }
+                                                        ],
+                                                        "errorMessage": "Please fill all the required fields",
+                                                        "required_fields": [
+                                                            "policy_details_validation_chassis_number_input",
+                                                            "policy_details_validation_engine_number_input",
+                                                            "policy_details_validation_name_input",
+                                                            "policy_details_validation_email_input",
+                                                            "policy_details_validation_policy_start_date_input"
+                                                        ]
+                                                    },
+                                                    "type": "validatePropsData"
+                                                }
+                                            ],
+                                            "conditions": {
+                                                "all": [
+                                                    {
+                                                        "value": 84745,
+                                                        "operator": "greaterThan",
+                                                        "valueToBechecked": 17056
+                                                    }
+                                                ]
+                                            },
+                                            "on_success": [
+                                                {
+                                                    "args": {
+                                                        "showToast": false,
+                                                        "on_success": [
+                                                            {
+                                                                "args": {
+                                                                    "id": "policy_details_validation_confirm_modal",
+                                                                    "parentId": "policy_details_validation_engine_chassis_number",
+                                                                    "gstNumberAttribute": "policy_details_validation_gst_field_input",
+                                                                    "do_not_invoke_modal": false,
+                                                                    "chasisNumberAttribute": "policy_details_validation_chassis_number_input",
+                                                                    "engineNumberAttribute": "policy_details_validation_engine_number_input",
+                                                                    "policyStartDateAttribute": "policy_details_validation_policy_start_date_input"
+                                                                },
+                                                                "type": "submitPolicyDetailsForNewCar"
+                                                            },
+                                                            {
+                                                                "args": {
+                                                                    "type": "TRACK_EVENT",
+                                                                    "payload": {
+                                                                        "email": null,
+                                                                        "phone": "6077778878",
+                                                                        "stage": "post_payment_policy_details_validation",
+                                                                        "journey": "new car",
+                                                                        "user_id": "",
+                                                                        "language": "",
+                                                                        "from_page": "",
+                                                                        "logged_in": "",
+                                                                        "page_name": "policy_details_validation",
+                                                                        "tracker_id": "",
+                                                                        "action_name": "tap_confirm_policy_details",
+                                                                        "action_type": "tap_btn",
+                                                                        "proposal_id": "92pDQH_gXzEGQbM7MyK3CQ",
+                                                                        "is_acko_customer": "",
+                                                                        "registration_number": null
+                                                                    },
+                                                                    "eventName": "action"
+                                                                },
+                                                                "type": "triggerSegmentEvent"
+                                                            }
+                                                        ],
+                                                        "errorMessage": "Please fill all the required fields",
+                                                        "required_fields": [
+                                                            "policy_details_validation_chassis_number_input",
+                                                            "policy_details_validation_engine_number_input",
+                                                            "policy_details_validation_name_input",
+                                                            "policy_details_validation_email_input",
+                                                            "policy_details_validation_pan_number_input",
+                                                            "policy_details_validation_policy_start_date_input"
+                                                        ]
+                                                    },
+                                                    "type": "validatePropsData"
+                                                }
+                                            ]
+                                        },
+                                        "type": "checkCondition"
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "id": "policy_details_validation_name_modal",
+                    "data": {
+                        "props": {
+                            "styles": {
+                                "desktop": {
+                                    "padding": "32px"
+                                }
+                            },
+                            "is_visible": false
+                        }
+                    },
+                    "type": "modal",
+                    "actions": {
+                        "on_load": [
+                            {
+                                "args": {
+                                    "type": "PAGE_EVENT",
+                                    "payload": {
+                                        "email": null,
+                                        "phone": "6077778878",
+                                        "stage": "post_payment_policy_details_validation",
+                                        "journey": "new car",
+                                        "page_name": "policy_details_validation",
+                                        "view_name": "view_modal_policy_RC_name_change",
+                                        "view_type": "view_modal",
+                                        "modal_name": "RC_name_change",
+                                        "proposal_id": "92pDQH_gXzEGQbM7MyK3CQ",
+                                        "is_acko_customer": "",
+                                        "registration_number": null,
+                                        "is_rc_name_autofilled": false
+                                    },
+                                    "eventName": "view"
+                                },
+                                "type": "triggerSegmentEvent"
+                            }
+                        ]
+                    },
+                    "children": [
+                        {
+                            "id": "policy_details_validation_name_modal_icon",
+                            "data": {
+                                "props": {
+                                    "alt": "icon",
+                                    "src": "/images/edit-policy.svg",
+                                    "styles": {
+                                        "width": "90px",
+                                        "height": "90px",
+                                        "margin-top": "-35px"
+                                    },
+                                    "mStyles": "width: 73px  !important;height:73px  !important;",
+                                    "is_visible": true
+                                }
+                            },
+                            "type": "image"
+                        },
+                        {
+                            "id": "policy_details_validation_name_modal_field",
+                            "data": {
+                                "props": {
+                                    "title": "What name should we mention on the policy?",
+                                    "styles": {
+                                        "title": "font-weight:600;",
+                                        "mobile": {
+                                            "title": "font-weight:500;font-size:14px;"
+                                        },
+                                        "padding": "0 0 32px 0 !important",
+                                        "margin-bottom": "0px"
+                                    },
+                                    "is_visible": true
+                                }
+                            },
+                            "type": "title_with_input",
+                            "children": [
+                                {
+                                    "id": "policy_details_validation_name_modal_field_input",
+                                    "data": {
+                                        "props": {
+                                            "name": "",
+                                            "note": [
+                                                "This name should match the name in the car’s registration certificate to avoid problems with the traffic police.",
+                                                "If you’ve recently bought a pre-owned car and applied for an registration certificate, enter the name mentioned in your registration certificate application."
+                                            ],
+                                            "type": "text",
+                                            "value": "",
+                                            "styles": {
+                                                "note": "padding-top: 12px; padding-bottom: -2px;"
+                                            },
+                                            "validate": {
+                                                "regex": "^[^~\\\\%!]{2,100}$",
+                                                "isOptional": false,
+                                                "invalidError": "Enter a valid name",
+                                                "requiredError": "Please enter the name"
+                                            },
+                                            "is_visible": true,
+                                            "payloadData": {
+                                                "name": "policy_holder_name"
+                                            },
+                                            "placeholder": "Full name",
+                                            "defaultValue": ""
+                                        }
+                                    },
+                                    "type": "inputfield",
+                                    "actions": {
+                                        "on_blur": [
+                                            {
+                                                "args": {
+                                                    "id": "policy_details_validation_name_modal_field_input",
+                                                    "dataAttribute": "value"
+                                                },
+                                                "type": "updateName"
+                                            }
+                                        ],
+                                        "on_exception": [
+                                            {
+                                                "args": {
+                                                    "type": "TRACK_EVENT",
+                                                    "payload": {
+                                                        "email": null,
+                                                        "phone": "6077778878",
+                                                        "stage": "Post_payment_policy_details_validation",
+                                                        "journey": "new car",
+                                                        "page_name": "policy_details_validation",
+                                                        "proposal_id": "92pDQH_gXzEGQbM7MyK3CQ",
+                                                        "exception_name": "invalid_name",
+                                                        "exception_type": "user_input_error",
+                                                        "is_acko_customer": "",
+                                                        "registration_number": null
+                                                    },
+                                                    "eventName": "exception"
+                                                },
+                                                "type": "triggerSegmentEvent"
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "id": "policy_details_validation_name_modal_selector_chips",
+                            "data": {
+                                "props": {
+                                    "title": "Why are you changing the name?",
+                                    "value": "",
+                                    "styles": {
+                                        "wrapper": {
+                                            "desktop": {
+                                                "marginBottom": "32px"
+                                            }
+                                        }
+                                    },
+                                    "options": [
+                                        {
+                                            "id": "The pre-filled name is not my full name",
+                                            "value": "The pre-filled name is not my full name",
+                                            "isSelected": false
+                                        },
+                                        {
+                                            "id": "Buying for someone else",
+                                            "value": "Buying for someone else",
+                                            "isSelected": false
+                                        }
+                                    ],
+                                    "validate": {
+                                        "regex": "",
+                                        "isOptional": false,
+                                        "invalidError": "Please select any option",
+                                        "requiredError": "Please select any option"
+                                    },
+                                    "is_visible": true,
+                                    "payloadData": {
+                                        "name": "reason_for_policy_holder_name_change"
+                                    }
+                                }
+                            },
+                            "type": "selector_chips_options",
+                            "actions": {
+                                "on_change": [
+                                    {
+                                        "args": {
+                                            "type": "TRACK_EVENT",
+                                            "payload": {
+                                                "email": null,
+                                                "phone": "6077778878",
+                                                "stage": "post_payment_policy_details_validation",
+                                                "journey": "new car",
+                                                "page_name": "policy_details_validation",
+                                                "action_name": "select_answer_",
+                                                "action_type": "select_answer",
+                                                "proposal_id": "92pDQH_gXzEGQbM7MyK3CQ",
+                                                "is_acko_customer": "",
+                                                "registration_number": null,
+                                                "is_rc_name_autofilled": false
+                                            },
+                                            "eventName": "action"
+                                        },
+                                        "type": "triggerSegmentEvent"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "id": "policy_details_validation_name_modal_disclaimer",
+                            "data": {
+                                "props": {
+                                    "text": "Remember to upload the new RC which has the same name as mentioned above, within 90 days to avoid delays during claim settlement.",
+                                    "is_visible": false
+                                }
+                            },
+                            "type": "disclaimer_card"
+                        },
+                        {
+                            "id": "policy_details_validation_name_modal_footer_button",
+                            "data": {
+                                "props": {
+                                    "label": "Confirm",
+                                    "is_visible": true
+                                }
+                            },
+                            "type": "primary_button",
+                            "actions": {
+                                "on_click": [
+                                    {
+                                        "args": {
+                                            "showToast": false,
+                                            "on_success": [
+                                                {
+                                                    "args": {
+                                                        "id": "policy_details_validation_name_input",
+                                                        "dataAttribute": "value",
+                                                        "sourceDetails": {
+                                                            "id": "policy_details_validation_name_modal_field_input",
+                                                            "dataAttribute": "value"
+                                                        }
+                                                    },
+                                                    "type": "updateStoreValue"
+                                                },
+                                                {
+                                                    "args": {
+                                                        "store_id": "policy_details_validation_name_modal_field_input",
+                                                        "payload_name": "policy_holder_name",
+                                                        "data_attribute": "value"
+                                                    },
+                                                    "type": "updatePayloadFromStore"
+                                                },
+                                                {
+                                                    "args": {
+                                                        "type": "selector_chips",
+                                                        "store_id": "policy_details_validation_name_modal_selector_chips",
+                                                        "payload_name": "reason_for_policy_holder_name_change",
+                                                        "data_attribute": "options"
+                                                    },
+                                                    "type": "updatePayloadFromStore"
+                                                },
+                                                {
+                                                    "args": {
+                                                        "id": "policy_details_validation_name_modal",
+                                                        "visibility": false
+                                                    },
+                                                    "type": "updateVisibility"
+                                                }
+                                            ],
+                                            "errorMessage": "Please fill all the required fields",
+                                            "required_fields": [
+                                                "policy_details_validation_name_modal_field_input",
+                                                "policy_details_validation_name_modal_selector_chips"
+                                            ]
+                                        },
+                                        "type": "validatePropsData"
+                                    },
+                                    {
+                                        "args": {
+                                            "type": "TRACK_EVENT",
+                                            "payload": {
+                                                "email": null,
+                                                "phone": "6077778878",
+                                                "stage": "post_payment_policy_details_validation",
+                                                "journey": "new car",
+                                                "user_id": "",
+                                                "language": "",
+                                                "from_page": "",
+                                                "logged_in": "",
+                                                "page_name": "policy_details_validation",
+                                                "modal_name": "buyer_name_change_modal",
+                                                "tracker_id": "",
+                                                "action_name": "tap_confirm_new_policy_holder_name",
+                                                "action_type": "tap_btn",
+                                                "proposal_id": "92pDQH_gXzEGQbM7MyK3CQ",
+                                                "is_acko_customer": "",
+                                                "registration_number": null
+                                            },
+                                            "eventName": "action"
+                                        },
+                                        "type": "triggerSegmentEvent"
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "id": "policy_details_validation_engine_chassis_modal",
+                    "data": {
+                        "props": {
+                            "styles": {
+                                "desktop": {
+                                    "padding": "32px"
+                                }
+                            },
+                            "is_visible": false
+                        }
+                    },
+                    "type": "modal",
+                    "children": [
+                        {
+                            "id": "policy_details_validation_engine_chassis_modal_body",
+                            "data": {
+                                "props": {
+                                    "title": "Why do we need your car's engine and chassis number?",
+                                    "points": [
+                                        "Your car's engine and chassis number is an unique identifier for ACKO and hence it helps us serve you better during claims.",
+                                        "We upload these details on e-Vahan (Ministry of road transport & highways) website from where police authorities can verify if your insurance policy is valid and active."
+                                    ],
+                                    "product": "car",
+                                    "is_visible": true
+                                }
+                            },
+                            "type": "engine_chasis_card_new_car"
+                        },
+                        {
+                            "id": "policy_details_validation_engine_chassis_modal_button",
+                            "data": {
+                                "props": {
+                                    "name": "TODO remove this",
+                                    "label": "Okay",
+                                    "is_visible": true
+                                }
+                            },
+                            "type": "primary_button",
+                            "actions": {
+                                "on_click": [
+                                    {
+                                        "args": {
+                                            "id": "policy_details_validation_engine_chassis_modal",
+                                            "visibility": false
+                                        },
+                                        "type": "updateVisibility"
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "id": "policy_details_validation_confirm_modal",
+                    "data": {
+                        "props": {
+                            "is_visible": false
+                        }
+                    },
+                    "type": "modal",
+                    "actions": {
+                        "on_load": [
+                            {
+                                "args": {
+                                    "type": "PAGE_EVENT",
+                                    "payload": {
+                                        "email": null,
+                                        "phone": "6077778878",
+                                        "stage": "post_payment_policy_details_validation",
+                                        "journey": "new car",
+                                        "page_name": "policy_details_validation",
+                                        "view_name": "view_modal_engine_chassis_not_entered_reconfirmation",
+                                        "view_type": "view_modal",
+                                        "modal_name": "engine_chassis_not_entered_reconfirmation",
+                                        "proposal_id": "92pDQH_gXzEGQbM7MyK3CQ",
+                                        "is_acko_customer": "",
+                                        "registration_number": null
+                                    },
+                                    "eventName": "view"
+                                },
+                                "type": "triggerSegmentEvent"
+                            }
+                        ]
+                    },
+                    "children": [
+                        {
+                            "id": "policy_details_validation_confirm_modal_body",
+                            "data": {
+                                "props": {
+                                    "path": "/images/error_alert_caution.svg",
+                                    "title": "We need your car’s engine/motor and chassis number to upload your policy on the Vahan website",
+                                    "product": "car",
+                                    "is_visible": true,
+                                    "description": "If you don’t have it handy, you can add it later on the ACKO app"
+                                }
+                            },
+                            "type": "confirm_card"
+                        },
+                        {
+                            "id": "policy_details_validation_confirm_modal_primary_button",
+                            "data": {
+                                "props": {
+                                    "label": "Add now",
+                                    "is_visible": true
+                                }
+                            },
+                            "type": "primary_button",
+                            "actions": {
+                                "on_click": [
+                                    {
+                                        "args": {
+                                            "type": "TRACK_EVENT",
+                                            "payload": {
+                                                "email": null,
+                                                "phone": "6077778878",
+                                                "stage": "post_payment_policy_details_validation",
+                                                "journey": "new car",
+                                                "user_id": "",
+                                                "language": "",
+                                                "from_page": "",
+                                                "logged_in": "",
+                                                "page_name": "policy_details_validation",
+                                                "modal_name": "engine_chassis_not_entered_reconfirmation",
+                                                "tracker_id": "",
+                                                "action_name": "tap_add_now_engine_chassis_number",
+                                                "action_type": "tap_btn",
+                                                "proposal_id": "92pDQH_gXzEGQbM7MyK3CQ",
+                                                "is_acko_customer": "",
+                                                "registration_number": null
+                                            },
+                                            "eventName": "action"
+                                        },
+                                        "type": "triggerSegmentEvent"
+                                    },
+                                    {
+                                        "args": {
+                                            "scroll_id": "engine_chassis_id"
+                                        },
+                                        "type": "scrollToId"
+                                    },
+                                    {
+                                        "args": {
+                                            "id": "policy_details_validation_confirm_modal",
+                                            "visibility": false
+                                        },
+                                        "type": "updateVisibility"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "id": "policy_details_validation_confirm_modal_secondary_button",
+                            "data": {
+                                "props": {
+                                    "label": "I'll do it later",
+                                    "is_visible": true
+                                }
+                            },
+                            "type": "secondary_button",
+                            "actions": {
+                                "on_click": [
+                                    {
+                                        "args": {
+                                            "id": "policy_details_validation_confirm_modal",
+                                            "parentId": "policy_details_validation_engine_chassis_number",
+                                            "gstNumberAttribute": "gst_number",
+                                            "do_not_invoke_modal": true,
+                                            "chasisNumberAttribute": "chassis_number",
+                                            "engineNumberAttribute": "engine_number"
+                                        },
+                                        "type": "submitPolicyDetails"
+                                    },
+                                    {
+                                        "args": {
+                                            "type": "TRACK_EVENT",
+                                            "payload": {
+                                                "email": null,
+                                                "phone": "6077778878",
+                                                "stage": "post_payment_policy_details_validation",
+                                                "journey": "new car",
+                                                "user_id": "",
+                                                "language": "",
+                                                "from_page": "",
+                                                "logged_in": "",
+                                                "page_name": "policy_details_validation",
+                                                "modal_name": "engine_chassis_not_entered_reconfirmation",
+                                                "tracker_id": "",
+                                                "action_name": "tap_do_it_later_engine_chassis_number",
+                                                "action_type": "tap_btn",
+                                                "proposal_id": "92pDQH_gXzEGQbM7MyK3CQ",
+                                                "is_acko_customer": "",
+                                                "registration_number": null
+                                            },
+                                            "eventName": "action"
+                                        },
+                                        "type": "triggerSegmentEvent"
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "id": "policy_details_validation_confirm_close_modal",
+                    "data": {
+                        "props": {
+                            "is_visible": false
+                        }
+                    },
+                    "type": "modal",
+                    "actions": {},
+                    "children": [
+                        {
+                            "id": "policy_details_validation_confirm_close_modal_body",
+                            "data": {
+                                "props": {
+                                    "path": "/images/error_alert_caution.svg",
+                                    "title": "We need this information to issue your policy",
+                                    "styles": {
+                                        "mobile": {
+                                            "title": {
+                                                "marginBottom": "24px"
+                                            }
+                                        },
+                                        "desktop": {
+                                            "title": {
+                                                "marginBottom": "24px"
+                                            }
+                                        }
+                                    },
+                                    "is_visible": true
+                                }
+                            },
+                            "type": "confirm_card"
+                        },
+                        {
+                            "id": "policy_details_validation_confirm_close_modal_body_button",
+                            "data": {
+                                "props": {
+                                    "label": "Add now",
+                                    "is_visible": true
+                                }
+                            },
+                            "type": "primary_button",
+                            "actions": {
+                                "on_click": [
+                                    {
+                                        "args": {
+                                            "id": "policy_details_validation_confirm_close_modal",
+                                            "visibility": false
+                                        },
+                                        "type": "updateVisibility"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "id": "policy_details_validation_confirm_close_modal_body_secondary_button",
+                            "data": {
+                                "props": {
+                                    "label": "I'll do it later",
+                                    "is_visible": true
+                                }
+                            },
+                            "type": "secondary_button",
+                            "actions": {
+                                "on_click": [
+                                    {
+                                        "args": {
+                                            "link": "/myaccount"
+                                        },
+                                        "type": "openUrl"
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "id": "policy_details_validation_layout_payment",
+                    "data": {
+                        "props": {
+                            "is_visible": false,
+                            "hideAnimation": true,
+                            "hideCloseButton": true,
+                            "maxHeightMobile": "100vh"
+                        }
+                    },
+                    "type": "modal",
+                    "actions": {
+                        "on_load": [
+                            {
+                                "args": {
+                                    "timeout": 3000,
+                                    "on_success": [
+                                        {
+                                            "args": {
+                                                "id": "policy_details_validation_layout_payment",
+                                                "value": false,
+                                                "dataAttribute": "is_visible"
+                                            },
+                                            "type": "updateStoreValue"
+                                        }
+                                    ]
+                                },
+                                "type": "checkTimeout"
+                            }
+                        ],
+                        "on_mounted": [
+                            {
+                                "args": {
+                                    "query": "payment_loader",
+                                    "on_success": [
+                                        {
+                                            "args": {
+                                                "id": "policy_details_validation_layout_payment",
+                                                "value": true,
+                                                "dataAttribute": "is_visible"
+                                            },
+                                            "type": "updateStoreValue"
+                                        }
+                                    ]
+                                },
+                                "type": "checkQuery"
+                            }
+                        ]
+                    },
+                    "children": [
+                        {
+                            "id": "policy_details_validation_layout_payment_loader",
+                            "data": {
+                                "props": {
+                                    "text": "Payment successful",
+                                    "is_visible": true
+                                }
+                            },
+                            "type": "details_added_loader"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "meta_data": {},
+    "current_node": "user_vehicle_info_collection_node"
+}
